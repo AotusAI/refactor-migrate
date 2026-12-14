@@ -1,6 +1,6 @@
 {
   "name": "refactor-migrate",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Plan safe refactors, dependency and framework upgrades, and dead-code removal with staged, reversible steps.",
   "author": {
     "name": "Aotus"
